@@ -7,7 +7,7 @@ name = "Universal Media Server"
 description.en = "A DLNA, UPnP and HTTP(S) Media Server"
 description.fr = "Un Serveur Multimedia DLNA, UPnP et HTTP(S)"
 
-version = "15.9.0~ynh1"
+version = "15.10.0~ynh1"
 
 maintainers = ["Krakinou"]
 
@@ -61,14 +61,14 @@ ram.runtime = "350M"
 
 [resources]
     [resources.sources.main]
-    arm64.url = "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.9.0/UMS-Linux-15.9.0-arm64.tgz"
-    arm64.sha256 = "db1d0809667d9aea595a63df614ce7e94ea1d5673d101c1cb4b092299f5bc77c"
-    amd64.url = "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.9.0/UMS-Linux-15.9.0-x86_64.tgz"
-    amd64.sha256 = "532d6311539beb27f44a353762f164b0b4e9dc452903476b4818d8af8d948ac9"
-    armhf.url = "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.9.0/UMS-Linux-15.9.0-armhf.tgz"
-    armhf.sha256 = "a130a4fdde8f5b1ab1fd819be6273958618ddc9dab0c7862e1653d3ce050d39b"
-    i386.url = "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.9.0/UMS-Linux-15.9.0-x86.tgz"
-    i386.sha256 = "c3b18caca1898ae91c817d7b755e55fed50dcb83f82bb04879f8f05a50fa8d7c"
+    arm64.url = "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.10.0/UMS-Linux-15.10.0-arm64.tgz"
+    arm64.sha256 = "5af9d69f33ee12a7b73be1a228474a9393f46931e8c9b38d934b3209b7b9cbc9"
+    amd64.url = "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.10.0/UMS-Linux-15.10.0-x86_64.tgz"
+    amd64.sha256 = "27c2cadeaf4bd0b9f4817c09736d23629dca28cd4e9ee2d235ff914a29a674f0"
+    armhf.url = "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.10.0/UMS-Linux-15.10.0-armhf.tgz"
+    armhf.sha256 = "b6f00e78fae36f17edd744772bf3d034f4a6ec4b72b94faa78adf7304c111a69"
+    i386.url = "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/download/15.10.0/UMS-Linux-15.10.0-x86.tgz"
+    i386.sha256 = "b4556e8ac0d5f4f044b4f3d1dee8b7da53c2f5ee9fe4ecbd479db2756064c40d"
 
     autoupdate.strategy = "latest_github_release"
 
